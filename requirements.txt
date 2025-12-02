@@ -1,0 +1,11 @@
+langgraph
+langchain
+langchain-google-genai
+langchain-community
+chromadb
+pydantic
+tavily-python
+python-dotenv
+sentence-transformers
+tf-keras
+langchain-huggingface
