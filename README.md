@@ -4,7 +4,7 @@
 
 ## 🎥 Demo Video
 
-[Watch Demo Video](YOUR_VIDEO_LINK_HERE)
+[Watch Demo Video](https://youtu.be/B8hC0Bxl06g)
 
 An intelligent agent that generates recipes based on available ingredients using LangGraph, RAG, and Tool Calling.
 
@@ -163,3 +163,4 @@ This project demonstrates:
 ## 📄 License
 
 MIT License - Created for MAT496 Capstone Project
+
